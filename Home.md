@@ -2,4 +2,4 @@
 
 
 
-## * [API Class](https://github.com/PyPixel/PyPixel/wiki/API)
+## **O** [API Class](https://github.com/PyPixel/PyPixel/wiki/API)
